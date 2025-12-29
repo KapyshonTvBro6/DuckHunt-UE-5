@@ -1,20 +1,45 @@
-Binaries
-DerivedDataCache
-Intermediate
-Saved
-.vscode
-.vs
+# UE5 Generated Files (ОБЯЗАТЕЛЬНО!)
+**/Binaries/**
+**/Build/**
+**/DerivedDataCache/**
+**/Intermediate/**
+**/Saved/**
+**/Content/Paks/**
+
+# Visual Studio
+.vs/
+.vscode/
 *.VC.db
 *.opensdf
 *.opendb
+*.suo
 *.sdf
 *.sln
-*.suo
-*.xcodeproj
-*.xcworkspace
-Content/Paks/*.pak
-Content/Paks/*.utoc
-Content/Paks/*.ucas
-Binaries/*
-Build/*
-DerivedDataCache/
+*.user
+*.userosscache
+*.sln.docstates
+
+# UE5 Projects
+*.uproject.backup
+*.uplugin.backup
+
+# Xcode (если используете Mac)
+*.xcodeproj/
+*.xcworkspace/
+
+# Logs
+*.log
+Saved/Logs/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Git
+.DS_Store
+.gitignore
+
+# Папки сборки (добавить ваши пути)
+D:\Unreal\DuckHuntGame\Build\
+D:\Unreal\DuckHuntGame\Binaries\

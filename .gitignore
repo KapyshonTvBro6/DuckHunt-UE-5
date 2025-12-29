@@ -12,3 +12,9 @@ Saved
 *.suo
 *.xcodeproj
 *.xcworkspace
+Content/Paks/*.pak
+Content/Paks/*.utoc
+Content/Paks/*.ucas
+Binaries/*
+Build/*
+DerivedDataCache/
